@@ -1,0 +1,37 @@
+media:
+  input: assets/images
+  output: /assets/images
+content:
+  - name: projects
+    label: Engineering projects
+    type: collection
+    path: _projects
+    view:
+      fields: [title, category, order]
+    fields:
+      - {name: title, label: Project title, type: string, required: true}
+      - {name: category, label: Category, type: string, required: true}
+      - {name: order, label: Display order, type: number, required: true, default: 10}
+      - {name: year, label: Year, type: number}
+      - {name: summary, label: Short summary, type: text}
+      - {name: abstract, label: Expandable overview, type: text}
+      - {name: tools, label: Software and tools, type: string, list: true}
+      - {name: thumbnail, label: Cover image, type: image}
+      - {name: model, label: CAD model path, type: string}
+      - {name: report, label: PDF report path, type: string}
+      - {name: body, label: Project content, type: rich-text}
+  - name: profile
+    label: About me and skills
+    type: file
+    path: _data/profile.yml
+    fields:
+      - {name: photo, label: Profile picture, type: image}
+      - {name: bio, label: Biography, type: rich-text}
+      - {name: email, label: Email, type: string}
+      - {name: linkedin, label: LinkedIn URL, type: string}
+      - {name: github, label: GitHub URL, type: string}
+      - {name: resume, label: Resume path, type: string}
+      - {name: skills, label: Technical skills, type: string, list: true}
+settings:
+  content:
+    merge: true
