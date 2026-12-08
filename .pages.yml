@@ -1,0 +1,76 @@
+media: assets
+settings:
+  content:
+    merge: true
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    filename: "{primary}.md"
+    subfolders: false
+    fields:
+      - name: title
+        type: string
+      - name: category
+        type: string
+      - name: order
+        type: number
+      - name: year
+        type: number
+      - name: summary
+        type: string
+      - name: tools
+        type: string
+        list: true
+      - name: abstract
+        type: text
+      - name: thumbnail
+        type: image
+      - name: model
+        type: file
+      - name: report
+        type: file
+      - name: body
+        type: rich-text
+  - name: profile
+    label: Profile
+    type: file
+    path: _data/profile.yml
+    fields:
+      - name: photo
+        type: image
+      - name: email
+        type: string
+      - name: linkedin
+        type: string
+      - name: github
+        type: string
+      - name: resume
+        type: file
+      - name: bio
+        type: text
+      - name: skills
+        type: string
+        list: true
+  - name: experience
+    label: Experience
+    type: file
+    path: _data/experience.yml
+    list: true
+    fields:
+      - name: company
+        type: string
+      - name: role
+        type: string
+      - name: description
+        type: text
+  - name: site-settings
+    label: Site Settings
+    type: file
+    path: _config.yml
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: string
