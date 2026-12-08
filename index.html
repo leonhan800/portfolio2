@@ -1,0 +1,8 @@
+---
+layout: default
+title: Leon Han
+---
+<section class="intro"><div>{% if site.data.profile.photo %}<img class="portrait" src="{{ site.data.profile.photo | relative_url }}" alt="Portrait of {{ site.title }}">{% endif %}<h1>{{ site.title }}</h1><p class="subtitle">{{ site.description }}</p>{{ site.data.profile.bio | markdownify }}</div></section>
+<section id="projects"><h2>selected engineering projects</h2><div class="project-list">{% assign projects = site.projects | sort: 'order' %}{% for project in projects %}<div class="project">{% if project.thumbnail %}<a href="{{ project.url | relative_url }}"><img class="thumb" src="{{ project.thumbnail | relative_url }}" alt="{{ project.title | escape }}"></a>{% endif %}<div><a class="project-title" href="{{ project.url | relative_url }}">{{ project.title }}</a><div class="muted">{{ project.category }}{% if project.year %} · {{ project.year }}{% endif %}</div><p>{{ project.summary }}</p><div class="tags">{% for tool in project.tools %}<span>{{ tool }}</span>{% endfor %}</div>{% if project.abstract %}<details><summary>Overview</summary><p>{{ project.abstract }}</p></details>{% endif %}<a class="small" href="{{ project.url | relative_url }}">Project details ↗</a>{% if project.report %} · <a class="small" href="{{ project.report | relative_url }}">Report</a>{% endif %}</div></div>{% endfor %}</div></section>
+<section id="experience"><h2>experience</h2>{% for job in site.data.experience %}<div class="job"><strong>{{ job.company }}</strong> · {{ job.role }}<p>{{ job.description }}</p></div>{% endfor %}</section>
+<section><h2>technical skills</h2><p>{{ site.data.profile.skills | join: ' · ' }}</p></section>

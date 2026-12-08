@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<a class="back" href="{{ '/' | relative_url }}#projects">← All projects</a><h1>{{ page.title }}</h1><p class="muted">{{ page.category }}{% if page.year %} · {{ page.year }}{% endif %}</p><p>{{ page.summary }}</p>{% if page.thumbnail %}<img class="cover" src="{{ page.thumbnail | relative_url }}" alt="{{ page.title | escape }}">{% endif %}<div class="tags">{% for tool in page.tools %}<span>{{ tool }}</span>{% endfor %}</div><article>{{ content }}</article>{% if page.model %}<h2>3D model</h2><script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script><model-viewer src="{{ page.model | relative_url }}" camera-controls auto-rotate alt="Interactive CAD model"></model-viewer>{% endif %}{% if page.report %}<p><a href="{{ page.report | relative_url }}">Download technical report (PDF)</a></p>{% endif %}
