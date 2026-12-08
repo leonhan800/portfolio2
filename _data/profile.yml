@@ -1,9 +1,15 @@
-photo: ''
-email: ''
-linkedin: ''
-github: ''
-resume: ''
-bio: >-
-  I am a mechanical engineering student at Western University interested in mechanical design, dynamic systems, simulation and sustainable engineering.
-  My experience spans building systems, engineering analysis, and hands-on vehicle design. This site documents selected academic and personal projects.
-skills: [SolidWorks, MATLAB, Simulink, AutoCAD, Revit MEP, GD&T, FEA]
+photo: ""
+email: ""
+linkedin: ""
+github: ""
+resume: ""
+bio: |
+  balls
+skills:
+  - SolidWorks
+  - MATLAB
+  - Simulink
+  - AutoCAD
+  - Revit MEP
+  - GD&T
+  - FEA
