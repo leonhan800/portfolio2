@@ -1,15 +1,8 @@
 photo: ""
-email: ""
-linkedin: ""
+email: leonhan800@gmail.com
+linkedin: https://www.linkedin.com/in/leonhanleonhan/
 github: ""
 resume: ""
 bio: |
   balls
-skills:
-  - SolidWorks
-  - MATLAB
-  - Simulink
-  - AutoCAD
-  - Revit MEP
-  - GD&T
-  - FEA
+skills: []
